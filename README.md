@@ -4,6 +4,17 @@
 [![npm version](https://img.shields.io/npm/v/relevo.svg)](https://www.npmjs.com/package/relevo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> [!IMPORTANT]
+> **Relevo is no longer maintained. Everything it does is now part of [AIDaemon.ai](https://aidaemon.ai/?utm_source=github&utm_medium=referral&utm_campaign=relevo-deprecation).**
+>
+> - Claude Code, Codex, Gemini CLI, OpenCode, Antigravity and other agents hand work to each other and review each other. Each writer gets its own git worktree, so you can run several at once without them overwriting each other's files.
+> - Start, watch and steer them from your phone, a browser or a Kindle, not only from one terminal. Approve their next step from wherever you are.
+> - Same CLIs and logins you already use. Free, open source (MIT), and it runs on your own computer.
+>
+> **[Get AIDaemon.ai](https://aidaemon.ai/?utm_source=github&utm_medium=referral&utm_campaign=relevo-deprecation)** · [GitHub](https://github.com/davo20019/aidaemon)
+>
+> This repo stays public for reference. It will not get fixes or new releases.
+
 A multi-agent coding workspace that sits in front of local coding-agent CLIs so
 you can drive Claude Code, Codex, OpenCode, Cursor CLI, Antigravity (`agy`), and
 similar tools from one terminal. Each agent's transcript is fed back to the
